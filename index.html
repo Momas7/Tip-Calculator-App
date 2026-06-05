@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tip Calculator App</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <h1 class="logo">SPLI<br />TTER</h1>
+
+    <section class="calculator">
+      <div class="form-area">
+        <div class="field-group">
+          <label for="bill">Bill</label>
+
+          <div class="input-box">
+            <span>$</span>
+            <input type="number" id="bill" placeholder="0" min="0"  />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <p>Select Tip %</p>
+
+          <div class="tips-grid">
+            <button class="tip-btn" data-tip="5">5%</button>
+            <button class="tip-btn" data-tip="10">10%</button>
+            <button class="tip-btn" data-tip="15">15%</button>
+            <button class="tip-btn" data-tip="25">25%</button>
+            <button class="tip-btn" data-tip="50">50%</button>
+
+            <input 
+              type="number" 
+              id="customTip" 
+              placeholder="Custom" 
+              min="0" 
+            />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <div class="label-row">
+            <label for="people">Number of People</label>
+            <span id="errorMessage">Can't be zero</span>
+          </div>
+
+          <div class="input-box" id="peopleBox">
+            <span>👤</span>
+            <input type="number" id="people" placeholder="0" min="0" />
+          </div>
+        </div>
+      </div>
+
+      <div class="result-area">
+        <div class="result-row">
+          <div>
+            <h2>Tip Amount</h2>
+            <p>/ person</p>
+          </div>
+
+          <strong id="tipAmount">$0.00</strong>
+        </div>
+
+        <div class="result-row">
+          <div>
+            <h2>Total</h2>
+            <p>/ person</p>
+          </div>
+
+          <strong id="totalAmount">$0.00</strong>
+        </div>
+
+        <button id="resetBtn">RESET</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
